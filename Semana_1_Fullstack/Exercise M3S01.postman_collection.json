@@ -1,0 +1,149 @@
+{
+	"info": {
+		"_postman_id": "8bdebfdd-c0f3-4f75-9a06-326d4058cae3",
+		"name": "Exercise M3S01",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "41258248"
+	},
+	"item": [
+		{
+			"name": "Criar sugestão",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"title\": \"Improve Website Navigation\",\r\n  \"description\": \"The menu structure is confusing and should be reorganized for easier access.\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{baseURL}}/suggestions",
+					"host": [
+						"{{baseURL}}"
+					],
+					"path": [
+						"suggestions"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Listar todas as sugestões",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "{{baseURL}}/suggestions",
+					"host": [
+						"{{baseURL}}"
+					],
+					"path": [
+						"suggestions"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Buscar sugestão por ID com comentários",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "{{baseURL}}/suggestions/1/comments",
+					"host": [
+						"{{baseURL}}"
+					],
+					"path": [
+						"suggestions",
+						"1",
+						"comments"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Atualizar sugestão",
+			"request": {
+				"method": "PUT",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"title\": \"Improve Website Navigation and Layout\",\r\n  \"description\": \"PUT The menu structure and homepage layout should be reorganized for clarity.\"\r\n}\r\n",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{baseURL}}/suggestions/1",
+					"host": [
+						"{{baseURL}}"
+					],
+					"path": [
+						"suggestions",
+						"1"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Deletar sugestão",
+			"request": {
+				"method": "DELETE",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": ""
+				},
+				"url": {
+					"raw": "{{baseURL}}/suggestions/1",
+					"host": [
+						"{{baseURL}}"
+					],
+					"path": [
+						"suggestions",
+						"1"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Adicionar comentário a uma sugestão",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"text\": \"I agree with this suggestion! Navigation needs improvement.\"\r\n}\r\n",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{baseURL}}/suggestions/1/comments",
+					"host": [
+						"{{baseURL}}"
+					],
+					"path": [
+						"suggestions",
+						"1",
+						"comments"
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}
